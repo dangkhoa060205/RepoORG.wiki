@@ -14,3 +14,9 @@
 
 # Kiểm tra lại
 * git config --global --list
+
+# Kết nối máy Mac với GitHub bằng SSH key
+## Tạo SSH key
+## Cho macOS nhớ key
+## Copy public key
+## Dán key lên GitHub
