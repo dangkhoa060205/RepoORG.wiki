@@ -31,3 +31,12 @@ cat ~/.ssh/id_ed25519
 * git clone https://github.com/dangkhoa060205/RepoORG.git
 # xem trạng thái 
 * git status
+# Cho vào khu vực chờ
+* git add .,git add file.txt,...
+# Chụp snapshot
+* git commit
+# push lên github
+* git push ( main hoặc nhánh đã push lần 2 )
+* git push -u origin tennhanh
+# pull về máy
+* git pull ( sau khi đã clone )
