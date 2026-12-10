@@ -1,3 +1,7 @@
+# Cài Git trên macOS
+* brew install git
+# Kiểm tra máy đã có Git chưa
+* git --version
 # Khai báo tên và email cho Git
 1. git config --global user.name "Dang Khoa"
 2. git config --global user.email "email-ban-dang-ky-github@gmail.com"
