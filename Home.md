@@ -40,3 +40,9 @@ cat ~/.ssh/id_ed25519
 * git push -u origin tennhanh
 # pull về máy
 * git pull ( sau khi đã clone )
+# tạo nhánh
+* git switch -c tennhanh
+# xem nhánh
+* git branch
+# switch nhánh
+* git switch tennhanh
