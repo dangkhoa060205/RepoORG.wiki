@@ -23,3 +23,5 @@ eval "$(ssh-agent -s)"
 ssh-add --apple-use-keychain ~/.ssh/id_ed25519
 ## Copy public key
 pbcopy < ~/.ssh/id_ed25519.pub
+## Copy private key
+cat ~/.ssh/id_ed25519
