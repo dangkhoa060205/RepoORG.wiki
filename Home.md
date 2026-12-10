@@ -17,6 +17,9 @@
 
 # Kết nối máy Mac với GitHub bằng SSH key
 ## Tạo SSH key
+ssh-keygen -t ed25519 -C "email-ban-dang-ky-github@gmail.com"
 ## Cho macOS nhớ key
+eval "$(ssh-agent -s)"
+ssh-add --apple-use-keychain ~/.ssh/id_ed25519
 ## Copy public key
-## Dán key lên GitHub
+pbcopy < ~/.ssh/id_ed25519.pub
