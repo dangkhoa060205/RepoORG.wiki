@@ -29,3 +29,5 @@ cat ~/.ssh/id_ed25519
 # Clone về máy
 * git clone git@github.com:dangkhoa060205/hello-git.git
 * git clone https://github.com/dangkhoa060205/RepoORG.git
+#xem trạng thái 
+* git status
