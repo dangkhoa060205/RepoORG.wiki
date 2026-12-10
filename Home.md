@@ -25,3 +25,7 @@ ssh-add --apple-use-keychain ~/.ssh/id_ed25519
 pbcopy < ~/.ssh/id_ed25519.pub
 ## Copy private key
 cat ~/.ssh/id_ed25519
+
+# Clone về máy
+git clone git@github.com:dangkhoa060205/hello-git.git
+git clone https://github.com/dangkhoa060205/RepoORG.git
