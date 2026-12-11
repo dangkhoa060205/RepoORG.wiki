@@ -46,3 +46,6 @@ cat ~/.ssh/id_ed25519
 * git branch
 # switch nhánh
 * git switch tennhanh
+# xem thay đổi
+* git diff ( xem thay đổi nhưng chưa git add )
+* git diff --staged ( xem thay đổi nhưng chưa commit )
