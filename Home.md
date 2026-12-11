@@ -1,21 +1,21 @@
-# Cài Git trên macOS
+# 1. Cài Git trên macOS
 * brew install git
 
-# Kiểm tra máy đã có Git chưa
+# 2. Kiểm tra máy đã có Git chưa
 * git --version
 
-# Khai báo tên và email cho Git
-1. git config --global user.name "Dang Khoa"
-2. git config --global user.email "email-ban-dang-ky-github@gmail.com"
-3. git config --global init.defaultBranch main
+# 3. Khai báo tên và email cho Git
+3.1. git config --global user.name "Dang Khoa"
+3.2. git config --global user.email "email-ban-dang-ky-github@gmail.com"
+3.3. git config --global init.defaultBranch main
 * user.name: tên hiển thị trong commit, có thể là tên thật.
 * user.email: dùng đúng email bạn đã đăng ký GitHub.
 * init.defaultBranch main: đặt tên nhánh mặc định là main, giống GitHub.
 
-# Kiểm tra lại
+# 4. Kiểm tra lại
 * git config --global --list
 
-# Kết nối máy Mac với GitHub bằng SSH key
+# 5. Kết nối máy Mac với GitHub bằng SSH key
 ## Tạo SSH key
 ssh-keygen -t ed25519 -C "email-ban-dang-ky-github@gmail.com"
 ## Cho macOS nhớ key
@@ -26,26 +26,26 @@ pbcopy < ~/.ssh/id_ed25519.pub
 ## Copy private key
 cat ~/.ssh/id_ed25519
 
-# Clone về máy
+# 6. Clone về máy
 * git clone git@github.com:dangkhoa060205/hello-git.git
 * git clone https://github.com/dangkhoa060205/RepoORG.git
-# xem trạng thái 
+# 7. xem trạng thái 
 * git status
-# Cho vào khu vực chờ
+# 8. Cho vào khu vực chờ
 * git add .,git add file.txt,...
-# Chụp snapshot
+# 9. Chụp snapshot
 * git commit
-# push lên github
+# 10. push lên github
 * git push ( main hoặc nhánh đã push lần 2 )
 * git push -u origin tennhanh
-# pull về máy
+# 11. pull về máy
 * git pull ( sau khi đã clone )
-# tạo nhánh
+# 12. tạo nhánh
 * git switch -c tennhanh
-# xem nhánh
+# 13. xem nhánh
 * git branch
-# switch nhánh
+# 14. switch nhánh
 * git switch tennhanh
-# xem thay đổi
+# 15. xem thay đổi
 * git diff ( xem thay đổi nhưng chưa git add )
 * git diff --staged ( xem thay đổi nhưng chưa commit )
